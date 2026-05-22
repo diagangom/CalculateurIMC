@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IMC Calculator</title>
+    <link rel="stylesheet" href="css/index.css">
+    <script src="js/index.js"></script>
+</head>
+<body>
+    <h1>IMC Calculator</h1>
+    <form>
+        <label for="poids">Poids</label>
+        <input type="number" id="poids" placeholder="Poids (en kg)">
+        <label for="taille">Taille</label>
+        <input type="number" id="taille" placeholder="Taille (en m)">
+        <input type="button" value="Calculer IMC" onclick="calculerIMC()">
+    </form>
+    <div id="resultat"></div>
+</body>
+</html>

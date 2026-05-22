@@ -1,0 +1,17 @@
+label, input {
+    display: block;
+    margin-bottom: 10px;
+    width: 100%;
+}
+h1, label, #resultat {
+    text-align: center;
+}
+input {
+    width: 98%;
+    height: 35px;
+}
+#resultat {
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
