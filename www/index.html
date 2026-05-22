@@ -16,6 +16,49 @@
         <input type="number" id="taille" placeholder="Taille (en m)">
         <input type="button" value="Calculer IMC" onclick="calculerIMC()">
     </form>
+    
     <div id="resultat"></div>
+
+    <div class="imc-table-container">
+        <h3>Interprétation de l'IMC</h3>
+        <table class="imc-table">
+            <thead>
+                <tr>
+                    <th>IMC ($kg/m^2$)</th>
+                    <th>Interprétation</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr id="row-denutrition">
+                    <td>Moins de 16,5</td>
+                    <td>Dénutrition</td>
+                </tr>
+                <tr id="row-maigreur">
+                    <td>16,5 à 18,5</td>
+                    <td>Maigreur</td>
+                </tr>
+                <tr id="row-normal">
+                    <td>18,5 à 25</td>
+                    <td>Poids normal</td>
+                </tr>
+                <tr id="row-surpoids">
+                    <td>25 à 30</td>
+                    <td>Surpoids</td>
+                </tr>
+                <tr id="row-obesite1">
+                    <td>30 à 35</td>
+                    <td>Obésité modérée</td>
+                </tr>
+                <tr id="row-obesite2">
+                    <td>35 à 40</td>
+                    <td>Obésité sévère</td>
+                </tr>
+                <tr id="row-obesite3">
+                    <td>40 et plus</td>
+                    <td>Obésité morbide ou massive</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
 </body>
 </html>

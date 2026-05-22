@@ -1,3 +1,4 @@
+/* Vos styles d'origine */
 label, input {
     display: block;
     margin-bottom: 10px;
@@ -14,4 +15,54 @@ input {
     margin-top: 20px;
     font-size: 20px;
     font-weight: bold;
+    color: #2c3e50;
+    padding: 10px;
+}
+
+/* ========================================== */
+/* NOUVEAU : Design du tableau d'interprétation */
+/* ========================================== */
+.imc-table-container {
+    margin: 30px auto;
+    max-width: 95%;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    padding: 15px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.imc-table-container h3 {
+    text-align: center;
+    color: #333333;
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+    border-bottom: 2px solid #f1f1f1;
+    padding-bottom: 10px;
+}
+
+.imc-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.imc-table th, .imc-table td {
+    padding: 12px 10px;
+    border-bottom: 1px solid #eeeeee;
+    font-size: 0.95rem;
+}
+
+.imc-table th {
+    background-color: #f8f9fa;
+    color: #555555;
+    font-weight: bold;
+}
+
+/* Styles pour la coloration des lignes actives (via le JS) */
+.active-row {
+    font-weight: bold;
+    border-left: 5px solid #007bff;
+    background-color: rgba(0, 123, 255, 0.1) !important;
 }
